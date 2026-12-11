@@ -1,0 +1,6 @@
+{
+  "name": "Pitch Elite 26",
+  "description": "Realistic 3D football game with full 11v11 matches, stadium atmosphere, goalkeeper AI, set pieces, and broadcast presentation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
